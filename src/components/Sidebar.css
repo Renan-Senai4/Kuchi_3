@@ -1,0 +1,32 @@
+.supernova-sidebar{
+    width: 250px;
+    height: 100vh;
+    background-color: #d30303;
+    border-right: 1px solid #1e293b;
+    padding: 20px;
+    
+    
+}
+
+.logo{
+    color: #ffffff;
+    margin-bottom: 40px;
+    font-size: 1.5rem;
+}
+
+.nav-item{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    color: #ebecee;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-item.active{
+    background-color: #3b1e1e;
+    color: white;
+}
+
